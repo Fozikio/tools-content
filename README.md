@@ -1,7 +1,7 @@
 # @fozikio/tools-content
 
 > **Built into cortex-engine v1.0.0+**
-> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core — no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
+> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core â€” no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
 
 
 Content pipeline plugin for cortex-engine. Manage content pieces through a multi-stage pipeline from idea to publication across blogs, social posts, newsletters, and dev.to articles.
@@ -22,19 +22,13 @@ npm install @fozikio/tools-content
 
 ## Usage
 
+List the package under `plugins` in your cortex config (`.fozikio/agent.yaml`, or `.fozikio/config.yaml` if you have no `agent.yaml`). The engine imports it and registers its tools:
+
 ```yaml
-# cortex-engine config
-plugins:
-  - package: "@fozikio/tools-content"
-```
-
-```typescript
-import contentPlugin from "@fozikio/tools-content";
-import { CortexEngine } from "@fozikio/cortex-engine";
-
-const engine = new CortexEngine({
-  plugins: [contentPlugin],
-});
+cortex:
+  store: sqlite
+  plugins:
+    - "@fozikio/tools-content"
 ```
 
 ## Documentation
